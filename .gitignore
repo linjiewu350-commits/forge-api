@@ -1,0 +1,15 @@
+node_modules/
+dist/
+build/
+# API 本地数据
+data/
+*.db
+*.db-shm
+*.db-wal
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+coverage/
+.turbo/

@@ -1,0 +1,22 @@
+{
+  "name": "@forge/api",
+  "private": true,
+  "version": "0.0.1",
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch-path=src src/index.js",
+    "start": "node src/index.js",
+    "worker": "node src/worker.js",
+    "test": "node --test test/**/*.test.js"
+  },
+  "dependencies": {
+    "@fastify/cors": "^10.0.2",
+    "@fastify/jwt": "^9.0.3",
+    "@forge/contracts": "git+https://github.com/linjiewu350-commits/forge-contracts.git#main",
+    "better-sqlite3": "^11.7.0",
+    "bullmq": "^5.34.5",
+    "fastify": "^5.2.1",
+    "ioredis": "^5.4.2"
+  },
+  "description": "Forge API：用户、任务（文件存储，开发用）"
+}
